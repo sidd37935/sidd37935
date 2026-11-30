@@ -1,59 +1,72 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:6D28D9&height=200&section=header&text=Siddharth%20Pandey&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%2F%20ML%20%7C%20GenAI%20%7C%20Python%20Backend%20%7C%20Cloud%20%26%20DevSecOps&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:164E63,100:6D28D9\&height=200\&section=header\&text=Siddharth%20Pandey\&fontSize=46\&fontColor=FFFFFF\&fontAlignY=38\&desc=AI%20%2F%20ML%20%7C%20GenAI%20%7C%20Python%20Backend%20%7C%20Cloud%20%26%20DevSecOps\&descAlignY=60\&descSize=16)" width="100%" alt="Siddharth Pandey"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:6D28D9&height=220&section=header&text=Siddharth%20Pandey&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Analytics%20%7C%20Cloud%20%26%20DevSecOps%20%7C%20AI%20Automation%20%7C%20GenAI%20%26%20AgenticAI&descAlignY=60&descSize=16" width="100%" alt="Siddharth Pandey - Data Analytics, Cloud and DevSecOps, AI Automation, GenAI and Agentic AI"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=800&lines=Building+Practical+GenAI+%26+RAG+Applications;Developing+Python+Backend+APIs+%26+Integrations;Exploring+Machine+Learning+%26+Data+Analytics;Working+on+Cloud%2C+CI%2FCD+%26+DevSecOps;Connecting+Intelligent+Applications+with+Secure+Engineering](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=17\&duration=3000\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=800\&lines=Building+Practical+GenAI+%26+RAG+Applications;Developing+Python+Backend+APIs+%26+Integrations;Exploring+Machine+Learning+%26+Data+Analytics;Working+on+Cloud%2C+CI%2FCD+%26+DevSecOps;Connecting+Intelligent+Applications+with+Secure+Engineering)" alt="Professional focus animation"/>
+**Building GenAI Applications & Intelligent Systems**
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Exploring+AI+Automation+%26+Agentic+AI;Working+Across+Cloud%2C+DevOps+%26+Application+Security;Building+Practical+GenAI+%26+RAG+Applications;Developing+Python+Backend+APIs+%26+Integrations;Applying+Machine+Learning+to+Real-World+Data;Integrating+GitHub%2C+Azure+DevOps+%26+CI%2FCD" alt="Professional focus"/>
 
+<br/>
 
-\
+[![Download My Resume](https://img.shields.io/badge/Download%20My%20Resume-PDF-6D28D9?style=for-the-badge&logo=readdotcv&logoColor=white)](./Siddharth_Pandey_Resume.pdf)
 
-
-\</div>
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a final-year **B.Tech student specializing in Artificial Intelligence & Machine Learning**, with a strong foundation in Python, Machine Learning, Data Analytics and Generative AI.
+I'm a final-year **B.Tech student in Artificial Intelligence & Machine Learning** with about **9 months of combined internship experience** across data analytics, Python backend development, Cloud, DevOps and DevSecOps.
 
-I enjoy building practical applications, from **RAG-based document Q&A systems** and ML-powered analytics dashboards to Python backend services and API integrations.
+My work sits at the intersection of three areas:
 
-Currently working as a **Junior DevOps Engineer Intern at 9USRCRAFT**, contributing to DevSecOps360 through Python backend development, REST APIs, GitHub OAuth integrations, Azure DevOps connectivity, CI/CD workflows and application security.
+- **AI/ML foundation:** Python, Machine Learning and Data Science from my degree and hands-on projects.
+- **GenAI applications:** building RAG-based systems with LangChain, FAISS and Groq-hosted LLaMA.
+- **Industry engineering:** Python backend APIs, GitHub and Azure DevOps integrations, CI/CD workflows and cloud monitoring through my internship at 9USRCRAFT.
 
-Interested in **AI/ML Engineering, Generative AI, Python Backend Development, Cloud Computing and DevSecOps**.
+I like turning data and models into working, secure applications that people can actually use.
+
+| | |
+|---|---|
+| 🎓 **Education** | B.Tech (AI & ML), 2023–2027 · CGPA 7.25/10 |
+| 💼 **Currently** | Junior DevOps Engineer Intern at 9USRCRAFT |
+| 📍 **Location** | Varanasi / Lucknow, India |
 
 ---
 
 ## 💼 Professional Experience
 
-### Junior DevOps Engineer Intern | 9USRCRAFT
-
+### Junior DevOps Engineer Intern · 9USRCRAFT
 *June 2026 – Present*
 
-**Current Project: DevSecOps360**
+**Current project: DevSecOps360**
 
-- Contributing to Python backend development and REST API implementation.
-- Working on GitHub OAuth authentication and repository integrations.
-- Implementing Azure DevOps connector integration.
-- Developing GitHub Actions workflow detection and CI workflow generation.
-- Working on authentication, authorization and organization-level data isolation.
-- Performing API debugging, testing, UAT and deployment-related activities.
+- Developing Python backend features and implementing REST APIs.
+- Implementing GitHub OAuth authentication and repository integrations.
+- Building the Azure DevOps connector integration.
+- Working on GitHub Actions workflow detection and CI workflow generation.
+- Contributing to CI/CD and security workflow integrations.
+- Working on authentication, authorization, organization-level data isolation and access control.
+- Debugging APIs, testing, UAT and deployment-related activities.
 
-**Previous Project: FinOps Copilot**
+`Python` `REST APIs` `GitHub OAuth` `Azure DevOps` `GitHub Actions` `CI/CD`
 
-- Worked on Azure/AWS resource discovery, monitoring and cost optimization.
-- Contributed to Python-based cloud integration and monitoring workflows.
+**Previous project: FinOps Copilot**
 
-### Python Developer (Data Analytics) Intern | VinraTech
+- Extended an Azure-based FinOps solution to AWS with resource discovery and monitoring across EC2, RDS, EBS, ELB and EKS.
+- Built Python-based cloud integrations, monitoring workflows and cost-optimization logic.
 
+`Python` `AWS` `Azure` `Git` `Azure DevOps` `Docker` `CI/CD`
+
+### Python Developer (Data Analytics) Intern · VinraTech
 *June 2025 – August 2025*
 
-- Developed Python-based ETL and data-processing workflows using Pandas and NumPy.
-- Worked on data cleaning, transformation and preparation for ML workflows.
-- Built baseline Machine Learning models using Scikit-learn.
-- Created data visualizations using Matplotlib and Seaborn.
+- Developed Python ETL and data-processing workflows with Pandas and NumPy.
+- Cleaned, transformed and prepared multi-source datasets for Machine Learning workflows.
+- Built baseline ML models using Scikit-learn.
+- Created Matplotlib and Seaborn visualizations to communicate trends and business insights.
+
+`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn`
 
 ---
 
@@ -61,120 +74,147 @@ Interested in **AI/ML Engineering, Generative AI, Python Backend Development, Cl
 
 ### 1. RAG-Based Document Q&A System
 
-**Python · LangChain · FAISS · Groq API · LLaMA · Streamlit · Transformer Embeddings**
+An interactive Retrieval-Augmented Generation application. Users upload a PDF and ask questions in natural language; answers are generated from the retrieved parts of the document.
 
-An interactive document question-answering application that uses Retrieval-Augmented Generation to retrieve relevant information from uploaded PDFs and generate context-aware answers.
+**Architecture**
 
-**Key Implementation:**
+```
+PDF upload → Text extraction → Chunking → Transformer embeddings → FAISS index
+                                                                       ↓
+              Streamlit UI  ←  Groq-hosted LLaMA  ←  LangChain  ←  Semantic retrieval
+```
 
-- Built document ingestion, text chunking and embedding workflows.
-- Implemented semantic retrieval using FAISS vector indexing.
-- Integrated LangChain with Groq-hosted LLaMA models.
-- Developed an interactive Streamlit interface for PDF-based question answering.
+**Key implementation**
 
-**Links:** [Live Demo](https://sidd37935-rag-document-q-a-app-x4jhfn.streamlit.app/) · [GitHub Repository](https://github.com/sidd37935/RAG-datasurgeonBOT)
+- PDF ingestion, text extraction and document chunking.
+- Transformer-based embeddings with FAISS vector indexing.
+- Semantic retrieval connected to Groq-hosted LLaMA through LangChain.
+- Streamlit interface for interactive PDF question answering.
+
+**Tech:** Python · LangChain · FAISS · Groq API · LLaMA · Streamlit · Transformer Embeddings
+
+🌐 [Live Demo](https://sidd37935-rag-document-q-a-app-x4jhfn.streamlit.app/) · 💻 [GitHub Repository](https://github.com/sidd37935/RAG-datasurgeonBOT)
+
+---
 
 ### 2. Intelligent E-Commerce Analytics Suite
 
-**Python · Pandas · NumPy · Scikit-learn · Linear Regression · Streamlit**
+An interactive analytics dashboard for exploring sales trends and product performance, with demand forecasting for pricing and sales planning.
 
-A data analytics application for exploring sales trends, product performance and demand forecasting.
+**Architecture**
 
-**Key Implementation:**
+```
+Raw sales data → Cleaning & preprocessing → Feature engineering
+                                                  ↓
+        Streamlit dashboard  ←  Linear Regression forecast + EDA visualizations
+```
 
-- Performed exploratory data analysis using Pandas and NumPy.
-- Developed a Linear Regression model for demand forecasting.
-- Applied feature engineering using pricing and historical sales data.
-- Created an interactive Streamlit analytics dashboard with visualizations.
+**Key implementation**
 
-**Links:** [GitHub Repository](https://github.com/sidd37935/ecomm-project)
+- Data cleaning, preprocessing and exploratory data analysis.
+- Feature engineering on pricing and historical sales data.
+- Linear Regression model for demand forecasting.
+- Interactive Streamlit dashboard with Matplotlib and Seaborn visualizations.
 
-### 3. DevSecOps360
+**Tech:** Python · Pandas · NumPy · Scikit-learn · Linear Regression · Streamlit · Matplotlib · Seaborn
 
-**Industry Project | 9USRCRAFT**
+💻 [GitHub Repository](https://github.com/sidd37935/ecomm-project)
 
-Contributing to an industry DevSecOps platform that integrates development repositories, backend services and security workflows.
+---
 
-**My Contributions:**
+### 3. DevSecOps360 *(Industry project · 9USRCRAFT)*
 
-- Python backend APIs and integration development.
-- GitHub OAuth and repository connectivity.
-- Azure DevOps connector integration.
-- GitHub Actions workflow detection and generation.
-- Authentication, authorization and organization-level access isolation.
-- CI/CD workflow integration, debugging and UAT.
+A company DevSecOps platform that connects development repositories, backend services and security workflows. This is professional work, not a personal project, and the source code is private. I describe only the parts I worked on.
 
-*Company project. Source code is private.*
+**High-level view of my area of work**
+
+```
+GitHub / Azure DevOps  ⇄  OAuth & connectors  ⇄  Python backend APIs
+                                                        ↓
+                              CI/CD workflows & security workflow integrations
+```
+
+| Area | My contribution |
+|---|---|
+| **Backend** | Python development and REST API implementation |
+| **Integrations** | GitHub OAuth and repository connectivity; Azure DevOps connector |
+| **CI/CD** | GitHub Actions workflow detection and CI workflow generation |
+| **Security & Access** | Authentication, authorization, organization-level data isolation |
+| **Quality** | API debugging, testing, UAT and deployment support |
 
 ---
 
 ## 🛠️ Technical Skills
 
-| Category         | Technologies                                                |
-| ---------------- | ----------------------------------------------------------- |
-| Programming      | Python, OOP, SQL, JavaScript                                |
-| Data Science     | NumPy, Pandas, Matplotlib, Seaborn                          |
-| Machine Learning | Scikit-learn, Regression, Classification, Clustering, PCA   |
-| Deep Learning    | PyTorch, TensorFlow, CNN, RNN, LSTM, Transformers           |
-| Generative AI    | LLMs, RAG, LangChain, FAISS, Groq, OpenAI API, Gemini API   |
-| Backend & APIs   | FastAPI, REST APIs, OAuth, Postman, Streamlit               |
-| Cloud            | AWS, Microsoft Azure                                        |
-| DevOps           | Docker, Kubernetes, Linux, CI/CD, Git, GitHub, Azure DevOps |
-| DevSecOps        | SAST, SCA, SBOM, Checkov, OWASP ZAP, GitHub Actions         |
-| Web Technologies | HTML, CSS, React, Next.js                                   |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,fastapi,docker,linux,git,github,aws,azure,postman&theme=dark" alt="Hands-on technologies"/>
+
+</div>
+
+| Category | Hands-on | Familiar With |
+|---|---|---|
+| **Programming** | Python, OOP, SQL | JavaScript |
+| **Data Science** | NumPy, Pandas, Matplotlib, Seaborn | – |
+| **Machine Learning** | Scikit-learn, Regression, Classification, Clustering, PCA | – |
+| **Deep Learning** | – | PyTorch, TensorFlow, CNN, RNN, LSTM, Transformers |
+| **Generative AI** | LLMs, RAG, LangChain, FAISS, Groq API, Transformer Embeddings | OpenAI API, Gemini API |
+| **Backend** | FastAPI, REST APIs, OAuth, Postman, Streamlit | – |
+| **Cloud** | AWS, Microsoft Azure | – |
+| **DevOps** | Docker, Linux, CI/CD, Git, GitHub, Azure DevOps | Kubernetes |
+| **DevSecOps** | GitHub Actions | SAST, SCA, SBOM, Checkov, OWASP ZAP |
 
 ---
 
 ## 📚 Currently Exploring
 
+- AI Automation and Agentic AI
 - MLOps and ML model deployment
 - LLM application development and optimization
-- Cloud-native application deployment
-- Kubernetes and container orchestration
+- Kubernetes and cloud-native deployment
 - DevSecOps automation and security integrations
 
 ---
 
 ## 🏆 Achievements
 
-- **Samsung Innovation Campus Hackathon 2024** — Selected among top student teams to present an AI-based solution at a national-level campus event.
-- **ISRO Defence Training Program** — Completed specialized training in AI and cybersecurity applications.
+- **Samsung Innovation Campus Hackathon 2024**: selected among top student teams to present an AI-based solution at a national-level campus event.
+- **ISRO Defence Training Program**: completed specialized training in AI and cybersecurity applications.
 
 ---
 
 ## 📜 Certifications
 
-- IBM AI & ML Professional Certificate — IBM / Coursera
-- Deep Learning Specialization — Udemy
-- GenAI Powered Data Analytics — Forage
-- Data Science & Data Visualization — Udemy
-- Python for Everybody — Coursera
-- SQL Bootcamp — Udemy
-- Cloud Architecture: Agent Skills, MCP & Cloud — Anthropic
+| Certification | Issuer |
+|---|---|
+| IBM AI & ML Professional Certificate | IBM / Coursera |
+| Deep Learning Specialization | Udemy |
+| GenAI Powered Data Analytics | Forage |
+| Data Science & Data Visualization | Udemy |
+| Python for Everybody | Coursera |
+| SQL Bootcamp | Udemy |
+| Cloud Architecture: Agent Skills, MCP & Cloud | Anthropic |
 
 ---
 
 ## 🎓 Education
 
-**B.Tech – Artificial Intelligence & Machine Learning**
-
-Khwaja Moinuddin Chishti Language University, Lucknow
-
-2023 – 2027 | CGPA: 7.35/10
+**B.Tech, Artificial Intelligence & Machine Learning**
+Khwaja Moinuddin Chishti Language University, Lucknow · 2023 – 2027 · CGPA 7.25/10
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in entry-level opportunities across AI/ML, Generative AI, Python Backend Development, Data Analytics, Cloud and DevOps.
+I'm looking for entry-level roles in **AI/ML, Generative AI, Python Backend, Data Analytics, Cloud/DevOps and DevSecOps**.
 
-\<div align="center">
+<div align="center">
 
-\
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/siddharth-pandey-a97b772a3/)
+[![Email](https://img.shields.io/badge/Email-Contact-0F172A?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:siddharthpandey8888@gmail.com)
 
+📄 [Download My Resume](./Siddharth_Pandey_Resume.pdf)
 
-\<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:0F172A&height=100&section=footer" width="100%" alt=""/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:0F172A&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6D28D9,100:0F172A\&height=100\&section=footer)" width="100%" alt="Footer"/>
-
-\</div>
+</div>
